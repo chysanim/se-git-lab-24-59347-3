@@ -1,12 +1,14 @@
-\# Project Features
+\## T-01 - Manager Login
+
+\- Added the T-01 manager login feature documentation.
+
+\- Added the user story and acceptance criteria.
 
 
 
-This file contains the list of project features.
+\## T-02: View Dashboard
 
+\- Allows managers to view the dashboard.
 
-
-Features will be added through individual
-
-feature branches.
+\- Provides an overview of transportation activities.
 
